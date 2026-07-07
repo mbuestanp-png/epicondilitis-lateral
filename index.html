@@ -1,0 +1,621 @@
+<!DOCTYPE html>
+<html lang="es">
+
+<head>
+
+<meta charset="UTF-8">
+
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<title>Batería Funcional - Epicondilitis Lateral</title>
+
+<link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet">
+
+<link rel="stylesheet" href="style.css">
+
+<link rel="preconnect" href="https://fonts.googleapis.com">
+
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+
+<link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+
+</head>
+
+<body>
+
+<nav class="navbar navbar-dark bg-primary">
+
+<div class="container">
+
+<span class="navbar-brand mb-0 h1">
+
+Evaluación Fisioterapéutica
+
+</span>
+
+</div>
+
+</nav>
+
+<header class="hero">
+
+<div class="container">
+
+<h1>Epicondilitis Lateral</h1>
+
+<p>
+
+Sistema Digital de Evaluación
+</p>
+
+</div>
+
+</header>
+
+<main class="container mt-5">
+    <!-- INFORMACIÓN DEL PACIENTE -->
+<section class="card shadow p-4 mb-4">
+
+    <h2 class="text-primary mb-4">
+        Información del Paciente
+    </h2>
+
+    <div class="row">
+
+        <div class="col-md-6 mb-3">
+            <label>Nombre del paciente</label>
+            <input type="text" class="form-control">
+        </div>
+
+        <div class="col-md-3 mb-3">
+            <label>Edad</label>
+            <input type="number" class="form-control">
+        </div>
+
+        <div class="col-md-3 mb-3">
+            <label>Sexo</label>
+            <select class="form-select">
+                <option>Seleccione</option>
+                <option>Masculino</option>
+                <option>Femenino</option>
+            </select>
+        </div>
+
+        <div class="col-md-6 mb-3">
+            <label>Ocupación</label>
+            <input type="text" class="form-control">
+        </div>
+
+        <div class="col-md-6 mb-3">
+            <label>Fecha de evaluación</label>
+            <input type="date" class="form-control">
+        </div>
+
+    </div>
+
+</section><section class="card shadow p-4 mb-4">
+
+<h2 class="text-primary mb-4">
+Historia Clínica
+</h2>
+
+<div class="row">
+
+<div class="col-md-6 mb-3">
+<label>Motivo de consulta</label>
+<textarea class="form-control" rows="3"></textarea>
+</div>
+
+<div class="col-md-6 mb-3">
+<label>Antecedentes personales</label>
+<textarea class="form-control" rows="3"></textarea>
+</div>
+
+<div class="col-md-6 mb-3">
+<label>Inspección</label>
+<textarea class="form-control" rows="3"></textarea>
+</div>
+
+<div class="col-md-6 mb-3">
+<label>Palpación</label>
+<textarea class="form-control" rows="3"></textarea>
+</div>
+
+<div class="col-md-6 mb-3">
+<label>Movilidad</label>
+<textarea class="form-control" rows="3"></textarea>
+</div>
+
+<div class="col-md-6 mb-3">
+<label>Observaciones</label>
+<textarea class="form-control" rows="3"></textarea>
+</div>
+
+</div>
+
+</section>
+    <section class="card shadow p-4">
+
+<h2>
+
+Historia Clínica
+
+</h2>
+
+<div class="row">
+
+<div class="col-md-6">
+
+<label>
+
+Motivo de consulta
+
+</label>
+
+<textarea
+class="form-control"
+rows="3">
+
+</textarea>
+
+</div>
+
+<div class="col-md-6">
+
+<label>
+
+Antecedentes personales
+
+</label>
+
+<textarea
+class="form-control"
+rows="3">
+
+</textarea>
+
+</div>
+
+</div>
+
+<div class="row">
+
+<div class="col-md-6">
+
+<label>
+
+Inspección
+
+</label>
+
+<textarea
+class="form-control"
+rows="3">
+
+</textarea>
+
+</div>
+
+<div class="col-md-6">
+
+<label>
+
+Palpación
+
+</label>
+
+<textarea
+class="form-control"
+rows="3">
+
+</textarea>
+
+</div>
+
+</div>
+
+</section>
+
+<section class="card shadow p-4">
+
+<h2>Información del Paciente</h2>
+
+<div class="row">
+
+<div class="col-md-6">
+
+<label>Nombre</label>
+
+<input
+type="text"
+class="form-control"
+id="nombre">
+
+</div>
+
+<div class="col-md-3">
+
+<label>Edad</label>
+
+<input
+type="number"
+class="form-control"
+id="edad">
+
+</div>
+
+<div class="col-md-3">
+
+<label>Sexo</label>
+
+<select class="form-control">
+
+<option>Masculino</option>
+
+<option>Femenino</option>
+
+</select>
+
+</div>
+
+</div>
+
+</section>
+
+</main>
+
+<script src="script.js"></script>
+
+</body>
+
+<!-- HISTORIA CLÍNICA -->
+<section class="card shadow p-4 mb-4">
+
+    <h2 class="text-primary mb-4">
+        <i class="bi bi-journal-medical"></i>
+        Historia Clínica
+    </h2>
+
+    <div class="row">
+
+        <div class="col-md-6 mb-3">
+            <label class="form-label"><strong>Motivo de consulta</strong></label>
+            <textarea class="form-control" rows="4"
+            placeholder="Ej.: Dolor en la cara lateral del codo derecho al levantar objetos y realizar movimientos repetitivos."></textarea>
+        </div>
+
+        <div class="col-md-6 mb-3">
+            <label class="form-label"><strong>Enfermedad actual</strong></label>
+            <textarea class="form-control" rows="4"
+            placeholder="Describa la evolución del cuadro clínico..."></textarea>
+        </div>
+
+        <div class="col-md-6 mb-3">
+            <label class="form-label"><strong>Antecedentes personales</strong></label>
+            <textarea class="form-control" rows="3"></textarea>
+        </div>
+
+        <div class="col-md-6 mb-3">
+            <label class="form-label"><strong>Antecedentes familiares</strong></label>
+            <textarea class="form-control" rows="3"></textarea>
+        </div>
+
+    </div>
+
+</section><section class="card shadow p-4 mb-4">
+
+<h2 class="text-primary">
+<i class="bi bi-info-circle-fill"></i>
+Epicondilitis Lateral
+</h2>
+
+<p class="mt-3">
+
+La epicondilitis lateral es una tendinopatía que afecta el origen común de los músculos extensores del antebrazo, especialmente el extensor radial corto del carpo. Se produce por movimientos repetitivos de extensión de muñeca y prensión, generando microlesiones que provocan dolor e incapacidad funcional.
+
+</p>
+
+<div class="row">
+
+<div class="col-md-4">
+
+<div class="card border-primary">
+
+<div class="card-body">
+
+<h5>Anatomía</h5>
+
+<p>
+Compromete el epicóndilo lateral del húmero y el tendón común de los músculos extensores.
+</p>
+
+</div>
+
+</div>
+
+</div>
+
+<div class="col-md-4">
+
+<div class="card border-success">
+
+<div class="card-body">
+
+<h5>Factores de Riesgo</h5>
+
+<ul>
+
+<li>Movimientos repetitivos</li>
+
+<li>Trabajo manual</li>
+
+<li>Uso excesivo del antebrazo</li>
+
+<li>Deportes de raqueta</li>
+
+</ul>
+
+</div>
+
+</div>
+
+</div>
+
+<div class="col-md-4">
+
+<div class="card border-danger">
+
+<div class="card-body">
+
+<h5>Síntomas</h5>
+
+<ul>
+
+<li>Dolor lateral del codo</li>
+
+<li>Debilidad de agarre</li>
+
+<li>Dolor al extender la muñeca</li>
+
+<li>Limitación funcional</li>
+
+</ul>
+
+</div>
+
+</div>
+
+</div>
+
+</div>
+
+</section><section class="card shadow p-4 mb-4">
+
+<h2 class="text-primary">
+<i class="bi bi-clipboard2-pulse-fill"></i>
+Evaluación Fisioterapéutica
+</h2>
+
+<div class="row">
+
+<div class="col-md-6">
+
+<label>Inspección</label>
+
+<textarea class="form-control" rows="3"></textarea>
+
+</div>
+
+<div class="col-md-6">
+
+<label>Palpación</label>
+
+<textarea class="form-control" rows="3"></textarea>
+
+</div>
+
+<div class="col-md-6 mt-3">
+
+<label>Movilidad Articular</label>
+
+<textarea class="form-control" rows="3"></textarea>
+
+</div>
+
+<div class="col-md-6 mt-3">
+
+<label>Fuerza Muscular</label>
+
+<select class="form-select">
+
+<option>5 Normal</option>
+
+<option>4 Buena</option>
+
+<option>3 Regular</option>
+
+<option>2 Deficiente</option>
+
+<option>1 Traza</option>
+
+<option>0 Nula</option>
+
+</select>
+
+</div>
+
+</div>
+
+</section><section class="card shadow p-4 mb-4">
+
+<h2 class="text-primary">
+<i class="bi bi-clipboard2-check-fill"></i>
+Batería de Pruebas Especiales
+</h2>
+<div class="table-responsive">
+
+    <table class="table table-bordered table-hover">
+
+        <thead class="table-primary">
+            <tr>
+                <th>Prueba</th>
+                <th>Resultado</th>
+                <th>Interpretación</th>
+            </tr>
+        </thead>
+
+        <tbody>
+
+            <tr>
+                <td>Test de Cozen</td>
+                <td>
+                    <select class="form-select" id="cozen">
+                        <option value="">Seleccione</option>
+                        <option value="positivo">Positiva</option>
+                        <option value="negativo">Negativa</option>
+                    </select>
+                </td>
+                <td>Dolor durante la extensión resistida de la muñeca.</td>
+            </tr>
+
+            <tr>
+                <td>Test de Mill</td>
+                <td>
+                    <select class="form-select" id="mill">
+                        <option value="">Seleccione</option>
+                        <option value="positivo">Positiva</option>
+                        <option value="negativo">Negativa</option>
+                    </select>
+                </td>
+                <td>Dolor al realizar el estiramiento de los extensores.</td>
+            </tr>
+
+            <tr>
+                <td>Test de Maudsley</td>
+                <td>
+                    <select class="form-select" id="maudsley">
+                        <option value="">Seleccione</option>
+                        <option value="positivo">Positiva</option>
+                        <option value="negativo">Negativa</option>
+                    </select>
+                </td>
+                <td>Dolor durante la extensión resistida del dedo medio.</td>
+            </tr>
+
+        </tbody>
+
+    </table>
+
+</div>
+
+</section>
+
+
+<!-- ================= ESCALA VISUAL ANÁLOGA (EVA) ================= -->
+
+<section class="card shadow p-4 mb-4">
+
+    <h2 class="text-primary">
+        <i class="bi bi-activity"></i>
+        Escala Visual Análoga (EVA)
+    </h2>
+
+    <label class="form-label">
+        Nivel de dolor
+    </label>
+
+    <input
+        type="range"
+        min="0"
+        max="10"
+        value="5"
+        id="eva"
+        class="form-range">
+
+    <h4 class="text-center">
+        <span id="valorEva">5</span>/10
+    </h4>
+
+    <p id="interpretacionEva"
+       class="text-center text-danger fw-bold">
+    </p>
+
+</section>
+
+<!-- ================= INTERPRETACIÓN CLÍNICA ================= -->
+
+<section class="card shadow p-4 mb-4">
+
+    <h2 class="text-primary">
+        <i class="bi bi-clipboard-check"></i>
+        Interpretación Clínica
+    </h2>
+
+    <div id="diagnosticoAutomatico" class="alert alert-info">
+        Complete las pruebas para obtener una interpretación clínica.
+    </div>
+
+    <div class="text-center mt-3">
+
+        <button
+            class="btn btn-primary btn-lg"
+            onclick="generarDiagnostico(); actualizarResumen();">
+
+            <i class="bi bi-clipboard-check"></i>
+            Generar Interpretación
+
+        </button>
+
+    </div>
+
+</section>
+
+<!-- ================= RESUMEN DE LA EVALUACIÓN ================= -->
+
+<section class="card shadow p-4 mb-5">
+
+    <h2 class="text-primary">
+        <i class="bi bi-file-earmark-medical"></i>
+        Resumen de la Evaluación
+    </h2>
+
+    <div class="row">
+
+        <div class="col-md-6">
+
+            <div class="alert alert-primary">
+
+                <h5>Pruebas Especiales</h5>
+
+                <p id="resumenPruebas">
+                    Sin resultados registrados.
+                </p>
+
+            </div>
+
+        </div>
+
+        <div class="col-md-6">
+
+            <div class="alert alert-success">
+
+                <h5>Estado del Paciente</h5>
+
+                <p id="estadoPaciente">
+                    Pendiente de evaluación.
+                </p>
+
+            </div>
+
+        </div>
+
+    </div>
+
+</section>
+
+</main>
+
+<script src="script.js"></script>
+
+</body>
+</html>

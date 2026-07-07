@@ -1,0 +1,142 @@
+/* ===========================
+   CONFIGURACIÓN GENERAL
+=========================== */
+
+*{
+margin:0;
+padding:0;
+box-sizing:border-box;
+font-family:'Poppins',sans-serif;
+}
+
+body{
+
+background:#eef5fb;
+
+color:#222;
+
+}
+
+/* ===========================
+NAVBAR
+=========================== */
+
+.navbar{
+
+background:#0d6efd !important;
+
+}
+
+.navbar-brand{
+
+font-size:25px;
+
+font-weight:bold;
+
+}
+
+/* ===========================
+PORTADA
+=========================== */
+
+.hero{
+
+background:linear-gradient(135deg,#0d6efd,#4aa3ff);
+
+padding:80px 20px;
+
+text-align:center;
+
+color:white;
+
+}
+
+.hero h1{
+
+font-size:48px;
+
+font-weight:700;
+
+margin-bottom:15px;
+
+}
+
+.hero p{
+
+font-size:22px;
+
+}
+
+/* ===========================
+TARJETAS
+=========================== */
+
+.card{
+
+border:none;
+
+border-radius:18px;
+
+margin-bottom:30px;
+
+}
+
+.card h2{
+
+color:#0d6efd;
+
+margin-bottom:20px;
+
+font-weight:bold;
+
+}
+
+/* ===========================
+FORMULARIOS
+=========================== */
+
+label{
+
+font-weight:600;
+
+margin-top:15px;
+
+}
+
+input,select{
+
+margin-top:5px;
+
+margin-bottom:15px;
+
+}
+
+/* ===========================
+BOTONES
+=========================== */
+
+button{
+
+border-radius:12px !important;
+
+}
+
+/* ===========================
+RESPONSIVE
+=========================== */
+
+@media(max-width:768px){
+
+.hero h1{
+
+font-size:32px;
+
+}
+
+.hero p{
+
+font-size:18px;
+
+}
+
+}
